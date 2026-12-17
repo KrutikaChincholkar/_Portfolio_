@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krutika Chincholkar | Portfolio</title>
+<meta name="claude:search" content="Krutika Chincholkar’s portfolio with detailed projects in games, machine learning, design and web, plus skills and awards. It includes a small playable rocket game, in bold colour blocks.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7eef2;--fg:#2b1030;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#160819;--fg:#fbeaf1;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#160819;--fg:#fbeaf1;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--fg);font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.45;font-size:1.05rem}
+main{max-width:760px;margin:auto;padding:16px;display:grid;gap:14px}
+section,header{border-radius:24px;padding:28px 24px;display:grid;gap:14px;background:var(--c);color:var(--t);min-width:0}
+h1,h2{font-weight:800;line-height:1;letter-spacing:-.02em}
+h1{font-size:clamp(2.8rem,11vw,5rem)}h2{font-size:2rem}h3{font-size:1.3rem;font-weight:800}
+article{border-top:2px solid currentColor;padding-top:12px;display:grid;gap:6px}
+a{color:inherit;font-weight:800;overflow-wrap:anywhere}
+small{font-size:.92rem}
+canvas{width:100%;background:#160819;border-radius:16px;touch-action:none;cursor:pointer}
+button{font:inherit;font-weight:800;padding:12px 22px;border-radius:99px;border:2px solid currentColor;background:none;color:inherit;justify-self:start}
+</style>
+</head>
+<body>
+<main>
+<header style="--c:#ff7eb6;--t:#2b1030"><h1>Krutika Chincholkar</h1><p>I build intelligent systems and interactive worlds. Now studying for an MSc in Human-Centred Interactive Technologies at the University of York.</p><p><a href="#play">Play my mini game</a></p></header>
+
+<section style="--c:#ffd84d;--t:#2b1030"><h2>Games</h2>
+<article><h3>Rocket Boost</h3><p>A 3D arcade game where you steer a rocket through moving obstacles with physics-based boosts. I modelled the 3D assets in Blender.</p><small>Unity, C#, Blender. February 2025</small><a href="https://github.com/KrutikaChincholkar/Rocket-X" target="_blank" rel="noopener">View code</a></article>
+<article><h3>Endless Royal Run</h3><p>A 2D endless runner with procedurally generated levels, difficulty that scales as you play and original pixel art.</p><small>Unity, C#, 2D physics, Photoshop</small><a href="https://github.com/KrutikaChincholkar/Princess-Runner" target="_blank" rel="noopener">View code</a></article>
+<article><h3>N-Queens</h3><p>Solves the classic chess puzzle with backtracking, placing queens on an N×N board so none can attack another.</p><small>C++, data structures</small><a href="https://krutika-chincholkar-07.itch.io/n-queens-2" target="_blank" rel="noopener">Open N-Queens 2</a></article></section>
+
+<section id="play" style="--c:#2b1030;--t:#ffd9e8"><h2>Rocket hop</h2><p>Tap the game or press space to boost. Dodge the pink blocks.</p><canvas id="g" width="600" height="320" tabindex="0" aria-label="Rocket dodging game"></canvas><p id="score" aria-live="polite">Tap to start</p></section>
+
+<section style="--c:#1f4e46;--t:#eafff4"><h2>Machine learning</h2>
+<article><h3>Traffic Eye and book recommendations</h3><p>Traffic Eye uses YOLO to adjust green-light timing to vehicle density, cutting idle time by 35%.</p><a href="https://github.com/KrutikaChincholkar/Traffic-Eye-Smart-Vision-Based-Traffic-Control-System" target="_blank" rel="noopener">Traffic Eye code</a><p>The book recommender uses collaborative filtering on reading history and ratings, served through a Flask API.</p><a href="https://github.com/KrutikaChincholkar/Book-Recommendation-System" target="_blank" rel="noopener">Book recommender code</a><small>Python, OpenCV, TensorFlow, Scikit-learn, Pandas</small></article></section>
+
+<section style="--c:#6c3df4;--t:#fff"><h2>Design and web</h2>
+<article><h3>Pastry Town</h3><p>A responsive food app prototype with component libraries, vector graphics and advanced prototyping.</p><small>Figma. September 2024</small><a href="https://www.figma.com/design/SR5qtCcWHO5vDNKT12jo7K/bakery?node-id=0-1" target="_blank" rel="noopener">View design</a></article>
+<article><h3>Real-time weather website</h3><p>Search a location and see live weather from the OpenWeatherMap API.</p><small>HTML, JavaScript, Tailwind CSS</small><a href="https://github.com/KrutikaChincholkar/Weather-Website" target="_blank" rel="noopener">View code</a></article>
+<article><h3>Neighbourhood website</h3><p>A website I designed around the idea of a neighbourhood.</p></article></section>
+
+<section style="--c:#ff6a3d;--t:#2b1030"><h2>Wins</h2>
+<article><h3>1st, Build-a-Thon 2.0</h3><p>Out of 200+ teams, with a generative AI mental health monitoring prototype. April 2025</p></article>
+<article><h3>2nd, DriveDev Hackathon</h3><p>Out of 350+ teams, in a 36-hour AI build. September 2024</p></article>
+<article><h3>Top 100, IdeaThon by IIT Delhi and SBI</h3><p>Among 9,000+ startups. April 2025</p></article></section>
+
+<section style="--c:#ffd9e8;--t:#2b1030"><h2>Skills and education</h2>
+<article><h3>Skills</h3><p>Python, C++, C#, JavaScript, HTML and CSS, YOLO, OpenCV, Scikit-learn, Unity, Blender, Figma, Git.</p></article>
+<article><h3>Education</h3><p>MSc Human-Centred Interactive Technologies, University of York, from 2026.<br>B.Tech Computer Science and Engineering, Lovely Professional University, 2022 to 2026.</p></article>
+<article><h3>Certificates</h3><p>UX Design Foundations and Wireframes and Prototypes (Coursera), Unity 3D Game Developer (Udemy), Advanced Java (Programming Pathshala).</p></article></section>
+
+<section style="--c:#2b1030;--t:#ffd9e8"><h2>Say hello</h2><a href="mailto:krutikachincholkar@gmail.com">krutikachincholkar@gmail.com</a><a href="https://github.com/KrutikaChincholkar" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/krutika-chincholkar-49257b252/" target="_blank" rel="noopener">LinkedIn</a></section>
+</main>
+<script>
+const c=document.getElementById('g'),x=c.getContext('2d'),out=document.getElementById('score');
+let y=160,v=0,blocks=[],n=0,t=0,on=false,last=0,acc=0,dead=0;
+function draw(){x.clearRect(0,0,600,320);x.fillStyle='#ff7eb6';blocks.forEach(b=>x.fillRect(b.x,b.y,36,b.h));x.font='42px serif';x.fillText('🚀',60,y+32)}
+function step(){v+=.35;y+=v;if(++t%80===1){const h=70+Math.random()*100;blocks.push({x:600,h,y:Math.random()<.5?0:320-h})}
+for(const b of blocks){b.x-=4;if(!b.done&&b.x<30){b.done=1;out.textContent='Score: '+(++n)}
+if(b.x<96&&b.x+36>68&&y+34>b.y&&y+6<b.y+b.h)end()}
+blocks=blocks.filter(b=>b.x>-40);if(y<-10||y>285)end()}
+function end(){if(!on)return;on=false;dead=Date.now();out.textContent='Crashed with '+n+'. Tap to try again'}
+function loop(now){acc+=Math.min(now-last,100);last=now;while(on&&acc>16.7){step();acc-=16.7}draw();if(on)requestAnimationFrame(loop)}
+function boost(){if(!on){if(Date.now()-dead<500)return;y=160;blocks=[];n=t=acc=0;on=true;out.textContent='Score: 0';last=performance.now();requestAnimationFrame(loop)}v=-6}
+c.addEventListener('pointerdown',boost);
+c.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();boost()}});
+draw();
+</script>
+</body>
+</html>
